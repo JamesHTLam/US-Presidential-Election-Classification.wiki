@@ -8,6 +8,6 @@ Data cleaning are done (i.e. only democrats and republicans data are left) for s
 County demographics attributes data downloaded from https://www.ers.usda.gov/data-products/county-level-data-sets/download-data/
 Data cleaning (i.e. remove unnecessary column) are done to ensure R would be able to read data.
 
-Rpubs:https://rpubs.com/JamesHTLam/934305
+Rpubs: https://rpubs.com/JamesHTLam/934305
 
 
